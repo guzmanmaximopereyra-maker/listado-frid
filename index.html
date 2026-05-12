@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda</title>
+
+</head>
+
+<body>
+    <form method="post">
+        <label for="nombre">Nombre: </label>
+        <input type="text" id="nombre" name="nombre" placeholder="Maximo" required>
+        <br>
+        <label for="correo">Correo Electronico: </label>
+        <input type="text" id="correo" name="correo" placeholder="a@hotmail" required>
+        <br>
+        <label for="edad">Edad: </label>
+        <input type="text" id="edad" name="edad" placeholder="16" required>
+        <br>
+        <button type="submit" id="confirmacion" onclick=datos();>Mandar Formulario</button>
+    </form>
+    <br>
+        <button type="submit" id="lista" onclick= listado()  >lista de usuarios</button>
+</body>
+<script>
+    let usuario = [];
+    function datos() {
+        str = "{nombre:" + document.getElementById('nombre').value + ", correo:" + document.getElementById('correo').value + ", edad:" + document.getElementById('edad').value + "}";
+        usuario.push(str);
+        localStorage.setItem("user", JSON.stringify(usuario));
+    }
+    function listado() {
+        url=lista.html
+    }
+        
+
+
+
+</script>
+
+</html>
